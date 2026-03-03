@@ -1,0 +1,2 @@
+# build-a-real-time-weather-dashboard-using-html-css-and-vanilla-javascript-only-n
+Antigravity project: Build a real-time weather dashboard using HTML, CSS, and vanilla JavaScript only (no frameworks). Requirements: 1) Fetch weather data from OpenWeatherMap free API (use a placeholder API key 'YOUR_API_KEY_HERE' that the user can replace). 2) Search by city name. 3) Display current weather: temperature, humidity, wind speed — eac
